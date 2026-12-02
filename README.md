@@ -10,8 +10,6 @@ O projeto busca identificar grupos de músicas com características sonoras seme
 
 ## Dataset
 
-## Dataset
-
 Utilizamos o [Spotify Tracks Dataset, de Maharshi Pandya, no Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/versions/1?resource=download). O CSV original não é incluído no GitHub devido ao tamanho.
 
 ### Baixar e preparar os dados
