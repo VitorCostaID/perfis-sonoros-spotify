@@ -1,0 +1,10 @@
+# Use Python 3.11 ou 3.12
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+hdbscan
+umap-learn
+jupyter
+nbstripout
