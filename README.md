@@ -10,7 +10,23 @@ O projeto busca identificar grupos de músicas com características sonoras seme
 
 ## Dataset
 
-`A definir`
+## Dataset
+
+Utilizamos o [Spotify Tracks Dataset, de Maharshi Pandya, no Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/versions/1?resource=download). O CSV original não é incluído no GitHub devido ao tamanho.
+
+### Baixar e preparar os dados
+
+1. Baixe o dataset pelo link acima e extraia o arquivo `dataset.csv`.
+2. Coloque o arquivo na pasta `data/raw/` do repositório. O caminho deve ficar assim:
+
+   ```text
+   data/raw/dataset.csv
+3. Instale as dependências conforme a seção Como executar.
+4. Abra o notebook notebooks/01_preparacao.ipynb e execute todas as células, de cima para baixo.
+O notebook verifica os dados, seleciona os atributos sonoros e aplica StandardScaler. Ao final, gera:
+- data/processed/spotify_padronizado.csv: atributos sonoros padronizados, usados nas etapas de clustering.
+- data/processed/spotify_preparado.csv: identificadores e gênero das faixas para consulta e interpretação posterior. O gênero não é usado no treinamento dos algoritmos.
+Cada pessoa que executar o projeto precisa baixar o CSV do Kaggle e colocá-lo em data/raw/ antes de rodar o notebook.
 
 ## Métodos
 
