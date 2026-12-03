@@ -84,6 +84,10 @@ As músicas que o DBSCAN marcou como ruído são, em média, mais faladas, instr
 - O DBCV foi calculado em amostras, e o DBSCAN usa um único raio para todo o espaço.
 - O gráfico em 2D do PCA mostra menos da metade da variância.
 
+## Apresentação
+
+[Slides do projeto](slides/Apresentacao_Perfis_Sonoros_Spotify.pdf)
+
 ## Como executar
 
 Requer Python 3.11 ou 3.12.
@@ -119,6 +123,7 @@ data/raw/        dataset original
 data/processed/  dados padronizados e rótulos dos agrupamentos
 notebooks/       relatório completo (projeto_final) e um notebook por etapa
 figures/         gráficos exportados
+slides/          apresentação em PDF
 docs/            divisão de tarefas
 ```
 
