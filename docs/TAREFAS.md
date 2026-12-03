@@ -46,9 +46,9 @@ Notebook: `notebooks/04_pca_visualizacoes.ipynb`
 Nome: **Vitor Costa**
 Notebook: `notebooks/05_interpretacao.ipynb`
 
-- [ ] Analisar as características de cada agrupamento
-- [ ] Identificar os perfis musicais encontrados, com exemplos representativos
-- [ ] Comparar os grupos com os gêneros originais
-- [ ] Investigar músicas atípicas e pontos de ruído
-- [ ] Organizar o README
-- [ ] Escrever conclusões e limitações
+- [x] Analisar as características de cada agrupamento
+- [x] Identificar os perfis musicais encontrados, com exemplos representativos
+- [x] Comparar os grupos com os gêneros originais
+- [x] Investigar músicas atípicas e pontos de ruído
+- [x] Organizar o README
+- [x] Escrever conclusões e limitações
